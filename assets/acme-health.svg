@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="30" viewBox="0 0 148 30" role="img" aria-label="Acme Health">
+  <rect x="2" y="2" width="26" height="26" rx="7" fill="#1d1d5c"/>
+  <path d="M12.5 8h5v4.5H22v5h-4.5V22h-5v-4.5H8v-5h4.5z" fill="#fff"/>
+  <text x="35" y="21.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#1d1d5c" letter-spacing="-0.3"><tspan font-weight="700">Acme</tspan><tspan font-weight="400" dx="4">Health</tspan></text>
+</svg>
